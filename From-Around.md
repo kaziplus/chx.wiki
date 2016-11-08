@@ -49,7 +49,7 @@ Given a positive integer of up to 16 digits, return `true` if it is a valid cred
 
 Here is the algorithm:
 
-1. If there are an even number of digits, double every other digit starting with the first, and if there are an odd number of digits, double every other digit starting with the second. Another way to think about it is, from the right to left, double every other digit starting with the second to last digit.
+(1) If there are an even number of digits, double every other digit starting with the first, and if there are an odd number of digits, double every other digit starting with the second. Another way to think about it is, from the right to left, double every other digit starting with the second to last digit.
 ```
 1714 => [1*, 7, 1*, 4] => [2, 7, 2, 4]
 
@@ -58,7 +58,7 @@ Here is the algorithm:
 891 => [8, 9*, 1] => [8, 18, 1]
 ```
 
-2. If a resulting doubled number is greater than 9, replace it with either the sum of it's own digits, or 9 subtracted from it.
+(2) If a resulting doubled number is greater than 9, replace it with either the sum of it's own digits, or 9 subtracted from it.
 ```
 [8, 18*, 1] => [8, (1+8), 1] => [8, 9, 1]
 
@@ -67,12 +67,12 @@ Here is the algorithm:
  [8, 18*, 1] => [8, (18-9), 1] => [8, 9, 1]
 ```
 
-3. Sum all of the final digits
+(3) Sum all of the final digits
 ```
  [8, 9, 1] => 8+9+1 => 18
 ```
 
-4. Finally, take that sum and divide it by 10. If the remainder equals zero, the original credit card number is valid.
+(4) Finally, take that sum and divide it by 10. If the remainder equals zero, the original credit card number is valid.
 ```
  18 (modulus) 10 => 8.  
 
